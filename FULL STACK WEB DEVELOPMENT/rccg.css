@@ -1,0 +1,9 @@
+body{  
+      background-color:gold;
+    }
+    h1:hover{  
+          color:red;
+        }
+        h1:active{   
+             color:white;
+            } 
